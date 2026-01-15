@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mariana Vieira | Portfólio</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+  <nav class="container nav">
+  <h2>Mariana Vieira</h2>
+
+  <div class="menu-toggle" id="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <ul id="nav-menu">
+    <li><a href="index.html">Início</a></li>
+    <li><a href="sobre.html">Sobre</a></li>
+    <li><a href="projetos.html">Projetos</a></li>
+    <li><a href="contato.html">Contato</a></li>
+  </ul>
+</nav>
+</header>
+
+<main class="hero">
+  <div class="hero-content">
+
+    <div class="contato">
+       <a href="https://www.linkedin.com/in/mariana-vieira-922b98326" target="_blank">
+        <i class="fa-brands fa-linkedin-in"></i>
+      </a>
+      <a href="https://github.com/marianavivieira" target="_blank">
+        <i class="fa-brands fa-github"></i>
+      </a>
+       <a href="mailto:mariana.carvalhov@outlook.com">
+        <i class="fa-solid fa-envelope"></i>
+      </a>
+    </div>
+
+    <h1>Mariana Vieira</h1>
+    <h3>UX • Design & Front-end</h3>
+
+    <div class="buttons">
+      <a class="btn primary" href="assets/Mariana Vieira_curriculo2026.pdf" download="Mariana_Vieira_CV.pdf">Download CV</a> 
+      <a class="btn secondary" href="https://wa.me/5513991221041" 
+         target="_blank">Contato</a> 
+    </div>
+
+  </div>
+</main>
+<script>
+  const menuToggle = document.getElementById("menu-toggle");
+  const navMenu = document.getElementById("nav-menu");
+
+  menuToggle.addEventListener("click", () => {
+    navMenu.classList.toggle("active");
+  });
+</script>
+</body>
+</html>
